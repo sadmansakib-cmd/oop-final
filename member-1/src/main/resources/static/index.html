@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aegis Consolidated | Healthcare, Consumer &amp; Agribusiness</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="/css/portal.css" rel="stylesheet">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+<!-- Sticky Clean Navbar -->
+<nav class="navbar navbar-expand-lg corp-navbar sticky-top py-2" aria-label="Main navigation">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2 fw-bold text-decoration-none" href="#home" data-route="home">
+            <span class="corp-brand-mark" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round">
+                    <path d="M12 2L20 7V17L12 22L4 17V7L12 2Z"/>
+                    <circle cx="12" cy="12" r="3" fill="currentColor" stroke="none"/>
+                </svg>
+            </span>
+            <span class="fw-bold" style="color: var(--corp-ink); font-size: 1.08rem; letter-spacing: 0.01em;">AEGIS GROUP</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" id="navbar-toggler-btn"
+                data-bs-toggle="collapse" data-bs-target="#mainNavCollapse"
+                aria-controls="mainNavCollapse" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavCollapse">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+                <li class="nav-item"><a class="nav-link active" href="#home" data-route="home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#businesses" data-route="businesses">Businesses</a></li>
+                <li class="nav-item"><a class="nav-link" href="#brands" data-route="brands">Brands &amp; Products</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about" data-route="about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#news" data-route="news">News &amp; Events</a></li>
+                <li class="nav-item"><a class="nav-link" href="#careers" data-route="careers">Careers</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact" data-route="contact">Contact</a></li>
+            </ul>
+            <div class="d-flex align-items-center gap-2 mt-2 mt-lg-0">
+                <a class="nav-link small text-muted px-2" href="/admin">Staff Portal</a>
+                <a class="btn btn-orange-pill btn-sm" href="#contact" data-route="contact">
+                    <span>Get in Touch</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<main class="flex-grow-1">
+
+    <!-- ===================== HOME PAGE ===================== -->
+    <section id="page-home" class="corp-page" data-page="home">
+        <!-- Hero -->
+        <div class="corp-hero">
+            <div class="corp-hero-backdrop" aria-hidden="true"></div>
+            <div class="corp-hero-dots" aria-hidden="true"></div>
+            <div class="container position-relative">
+                <div class="row align-items-center g-4 g-lg-5">
+                    <div class="col-lg-6">
+                        <span class="corp-eyebrow">Aegis Consolidated Industries</span>
+                        <h1 class="display-5 fw-bold mb-3" style="line-height: 1.14;">
+                            We Build <span class="text-accent-orange">Trusted Industries</span> That Scale.
+                        </h1>
+                        <p class="lead text-muted mb-4" style="font-size: 1.07rem; max-width: 34rem;">
+                            Aegis Consolidated delivers quality healthcare, everyday household essentials, agricultural innovation, and nationwide retail fulfillment for communities across Bangladesh.
+                        </p>
+                        <div class="d-flex flex-wrap align-items-center gap-3">
+                            <a href="#businesses" data-route="businesses" class="btn btn-orange-pill">
+                                <span>Explore More</span>
+                                <span class="btn-arrow-circle" aria-hidden="true">&rarr;</span>
+                            </a>
+                            <a href="#brands" data-route="brands" class="btn btn-outline-charcoal">
+                                Browse Products
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="position-relative px-md-3">
+                            <div class="hero-laptop-shell">
+                                <div class="hero-laptop-screen">
+                                    <div class="d-flex justify-content-between align-items-center pb-2 mb-3 border-bottom">
+                                        <div class="d-flex align-items-center gap-2">
+                                            <span class="d-inline-block rounded-circle" style="width:8px;height:8px;background:#f9571a;"></span>
+                                            <span class="fw-bold small" style="color: var(--corp-ink);">AEGIS GROUP</span>
+                                        </div>
+                                        <div class="d-flex gap-2 small text-muted" style="font-size: 0.72rem;">
+                                            <span>Healthcare</span>
+                                            <span>Consumer</span>
+                                            <span>Agri</span>
+                                            <span>Retail</span>
+                                        </div>
+                                    </div>
+                                    <div class="row g-3 align-items-center">
+                                        <div class="col-6">
+                                            <div class="fw-bold mb-1" style="font-size: 1.05rem; line-height: 1.25;">
+                                                Integrated <span class="text-accent-orange">Growth</span> Across 4 Sectors
+                                            </div>
+                                            <p class="text-muted mb-2" style="font-size: 0.74rem;">
+                                                Connecting certified manufacturing plants with regional distribution hubs.
+                                            </p>
+                                            <div class="d-flex gap-2">
+                                                <div class="p-2 rounded-3 bg-white border flex-fill text-center">
+                                                    <div class="fw-bold text-accent-orange tabular-nums" id="hero-stat-divisions">--</div>
+                                                    <div class="text-muted" style="font-size: 0.65rem;">Divisions</div>
+                                                </div>
+                                                <div class="p-2 rounded-3 bg-white border flex-fill text-center">
+                                                    <div class="fw-bold tabular-nums" id="hero-stat-products">--</div>
+                                                    <div class="text-muted" style="font-size: 0.65rem;">Products</div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-6">
+                                            <!-- Clean Isometric SVG Illustration -->
+                                            <svg viewBox="0 0 220 155" class="w-100 h-auto" role="img" aria-label="Enterprise growth illustration">
+                                                <defs>
+                                                    <linearGradient id="isoOrange" x1="0" y1="0" x2="1" y2="1">
+                                                        <stop offset="0%" stop-color="#ff7e47"/>
+                                                        <stop offset="100%" stop-color="#f9571a"/>
+                                                    </linearGradient>
+                                                </defs>
+                                                <polygon points="110,140 28,98 110,56 192,98" fill="#fff0e8" stroke="#ffd2be" stroke-width="1.5"/>
+                                                <polygon points="110,118 54,90 110,62 166,90" fill="#ffffff" stroke="#e5e9f2" stroke-width="1.5"/>
+                                                <rect x="66" y="42" width="22" height="52" rx="4" fill="#ffd9c7"/>
+                                                <rect x="98" y="24" width="22" height="70" rx="4" fill="url(#isoOrange)"/>
+                                                <rect x="130" y="52" width="22" height="42" rx="4" fill="#1b2230"/>
+                                                <circle cx="170" cy="36" r="14" fill="#fff0e8" stroke="#f9571a" stroke-width="2"/>
+                                                <path d="M164 36L168.5 40.5L176 32" fill="none" stroke="#f9571a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                                                <rect x="30" y="22" width="54" height="32" rx="6" fill="#ffffff" stroke="#eaedf3" stroke-width="1.5"/>
+                                                <line x1="38" y1="34" x2="72" y2="34" stroke="#f9571a" stroke-width="3" stroke-linecap="round"/>
+                                                <line x1="38" y1="43" x2="62" y2="43" stroke="#cbd5e1" stroke-width="3" stroke-linecap="round"/>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="hero-laptop-base d-none d-sm-block"></div>
+                            <div class="hero-accent-orb d-none d-md-block" aria-hidden="true"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3-Column Feature Strip -->
+        <div class="container">
+            <div class="corp-feature-strip p-3 p-md-4">
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="d-flex align-items-start gap-3">
+                            <span class="corp-icon-box" aria-hidden="true">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                                    <path d="M9 12h6M12 9v6"/>
+                                </svg>
+                            </span>
+                            <div>
+                                <h2 class="h6 fw-bold mb-1">Healthcare &amp; Pharma</h2>
+                                <p class="small text-muted mb-0">Certified wellness formulations and accessible home diagnostic tools.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="d-flex align-items-start gap-3">
+                            <span class="corp-icon-box" aria-hidden="true">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                    <line x1="3" y1="6" x2="21" y2="6"/>
+                                    <path d="M16 10a4 4 0 0 1-8 0"/>
+                                </svg>
+                            </span>
+                            <div>
+                                <h2 class="h6 fw-bold mb-1">Consumer &amp; Foods</h2>
+                                <p class="small text-muted mb-0">Botanical home hygiene and traceable kitchen staples for every household.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="d-flex align-items-start gap-3">
+                            <span class="corp-icon-box" aria-hidden="true">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="1" y="3" width="15" height="13" rx="2"/>
+                                    <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
+                                    <circle cx="5.5" cy="18.5" r="2.5"/>
+                                    <circle cx="18.5" cy="18.5" r="2.5"/>
+                                </svg>
+                            </span>
+                            <div>
+                                <h2 class="h6 fw-bold mb-1">Agri &amp; Cold-Chain</h2>
+                                <p class="small text-muted mb-0">High-yield hybrid seeds and temperature-controlled regional logistics.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- About Us Split Section -->
+        <div class="container py-5 my-lg-3">
+            <div class="row align-items-center g-4 g-lg-5">
+                <div class="col-lg-6">
+                    <span class="corp-eyebrow">About Us</span>
+                    <h2 class="h2 fw-bold mb-3">
+                        We're a team of specialists and <span class="text-accent-orange">industry builders.</span>
+                    </h2>
+                    <p class="text-muted mb-4">
+                        We combine disciplined manufacturing quality, farm-to-shelf supply chains, and customer-first research to strengthen essential everyday brands across every region we serve.
+                    </p>
+                    <div class="row g-2 mb-4">
+                        <div class="col-sm-6">
+                            <div class="corp-check-item"><span class="corp-check-dot">&#10003;</span><span>GMP Quality Assurance</span></div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="corp-check-item"><span class="corp-check-dot">&#10003;</span><span>Recyclable Packaging</span></div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="corp-check-item"><span class="corp-check-dot">&#10003;</span><span>Agronomy Advisory</span></div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="corp-check-item"><span class="corp-check-dot">&#10003;</span><span>Cold-Chain Logistics</span></div>
+                        </div>
+                    </div>
+                    <a href="#about" data-route="about" class="btn btn-orange-pill btn-sm">
+                        <span>Learn More</span>
+                        <span class="btn-arrow-circle" aria-hidden="true">&rarr;</span>
+                    </a>
+                </div>
+                <div class="col-lg-6">
+                    <div class="about-visual-frame">
+                        <svg viewBox="0 0 420 240" class="w-100 h-auto" role="img" aria-label="Aegis Consolidated leadership and operations">
+                            <rect x="12" y="16" width="396" height="208" rx="14" fill="#ffffff" stroke="#eaedf3"/>
+                            <rect x="32" y="36" width="160" height="168" rx="10" fill="#fff5ef"/>
+                            <circle cx="112" cy="92" r="26" fill="#141821"/>
+                            <path d="M68 168C68 140 90 126 112 126C134 126 156 140 156 168" fill="#f9571a"/>
+                            <rect x="212" y="42" width="172" height="42" rx="8" fill="#f8f9fc" stroke="#eaedf3"/>
+                            <circle cx="236" cy="63" r="10" fill="#f9571a"/>
+                            <rect x="256" y="56" width="96" height="6" rx="3" fill="#141821"/>
+                            <rect x="256" y="67" width="64" height="5" rx="2.5" fill="#94a3b8"/>
+                            <rect x="212" y="96" width="172" height="42" rx="8" fill="#f8f9fc" stroke="#eaedf3"/>
+                            <circle cx="236" cy="117" r="10" fill="#141821"/>
+                            <rect x="256" y="110" width="104" height="6" rx="3" fill="#141821"/>
+                            <rect x="256" y="121" width="76" height="5" rx="2.5" fill="#94a3b8"/>
+                            <rect x="212" y="150" width="172" height="42" rx="8" fill="#f8f9fc" stroke="#eaedf3"/>
+                            <circle cx="236" cy="171" r="10" fill="#ff9b6a"/>
+                            <rect x="256" y="164" width="88" height="6" rx="3" fill="#141821"/>
+                            <rect x="256" y="175" width="58" height="5" rx="2.5" fill="#94a3b8"/>
+                        </svg>
+                        <div class="about-floating-badge">
+                            <div class="fs-3 fw-bold lh-1 tabular-nums" id="about-badge-brands">--</div>
+                            <div class="small" style="opacity: 0.92;">Trusted Brands</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- What We Do / Divisions -->
+        <div class="corp-section-alt py-5">
+            <div class="container">
+                <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+                    <div>
+                        <span class="corp-eyebrow">Our Sectors</span>
+                        <h2 class="h2 fw-bold mb-1">What We Do</h2>
+                        <p class="text-muted mb-0">Core operating divisions delivering essential goods nationwide.</p>
+                    </div>
+                    <a href="#businesses" data-route="businesses" class="fw-semibold text-decoration-none text-accent-orange">All Divisions &rarr;</a>
+                </div>
+                <div class="row g-4" id="home-divisions-grid">
+                    <div class="col-12 text-muted">Loading business divisions&hellip;</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Featured Brands & Products -->
+        <div class="container py-5">
+            <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+                <div>
+                    <span class="corp-eyebrow">Our Portfolio</span>
+                    <h2 class="h2 fw-bold mb-1">Featured Brands &amp; Products</h2>
+                    <p class="text-muted mb-0">Explore flagship items across pharmaceuticals, home care, foods, and agri-science.</p>
+                </div>
+                <a href="#brands" data-route="brands" class="fw-semibold text-decoration-none text-accent-orange">View All Products &rarr;</a>
+            </div>
+            <div class="row g-4" id="home-featured-products">
+                <div class="col-12 text-muted">Loading featured products&hellip;</div>
+            </div>
+        </div>
+
+        <!-- News & Upcoming Events -->
+        <div class="corp-section-alt py-5">
+            <div class="container">
+                <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+                    <div>
+                        <span class="corp-eyebrow">Latest Updates</span>
+                        <h2 class="h2 fw-bold mb-1">News &amp; Upcoming Events</h2>
+                        <p class="text-muted mb-0">Operational milestones, sustainability initiatives, and corporate summits.</p>
+                    </div>
+                    <a href="#news" data-route="news" class="fw-semibold text-decoration-none text-accent-orange">View All News &amp; Events &rarr;</a>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-7">
+                        <div class="row g-3" id="home-news-grid">
+                            <div class="col-12 text-muted">Loading latest news&hellip;</div>
+                        </div>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="corp-card p-4 h-100">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h3 class="h5 fw-bold mb-0">Upcoming Events</h3>
+                                <a href="#news" data-route="news" class="small fw-semibold text-accent-orange text-decoration-none">Full Calendar</a>
+                            </div>
+                            <div class="d-flex flex-column gap-3" id="home-events-list">
+                                <div class="text-muted">Loading events&hellip;</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Orange CTA Banner + Floating Stats Bar -->
+        <div class="container py-5">
+            <div class="corp-cta-banner p-4 p-lg-5 mb-4">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-7">
+                        <h2 class="display-6 fw-bold mb-3">Let's build something great together.</h2>
+                        <p class="mb-4" style="color: rgba(255,255,255,0.92); max-width: 34rem;">
+                            Looking for institutional procurement, retail distribution partnerships, or product documentation? Reach our corporate desk directly.
+                        </p>
+                        <a href="#contact" data-route="contact" class="btn btn-white-pill">
+                            <span>Get in Touch</span>
+                            <span class="btn-arrow-circle" aria-hidden="true">&rarr;</span>
+                        </a>
+                    </div>
+                    <div class="col-lg-5 d-none d-lg-block text-center">
+                        <svg viewBox="0 0 280 150" class="w-75 h-auto" role="img" aria-label="Partnership collaboration illustration">
+                            <rect x="30" y="24" width="220" height="106" rx="14" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.35)"/>
+                            <circle cx="88" cy="70" r="18" fill="#ffffff"/>
+                            <path d="M58 118C58 100 72 90 88 90C104 90 118 100 118 118" fill="#141821"/>
+                            <rect x="132" y="48" width="94" height="14" rx="7" fill="#ffffff"/>
+                            <rect x="132" y="72" width="72" height="10" rx="5" fill="rgba(255,255,255,0.72)"/>
+                            <rect x="132" y="90" width="84" height="10" rx="5" fill="rgba(255,255,255,0.52)"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <div class="corp-stats-bar p-4">
+                <div class="row g-4 text-center text-sm-start">
+                    <div class="col-6 col-lg-3">
+                        <div class="d-flex align-items-center justify-content-center justify-content-sm-start gap-3">
+                            <span class="corp-icon-box" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+                            </span>
+                            <div>
+                                <div class="h4 fw-bold mb-0 tabular-nums" id="stat-bar-divisions">--</div>
+                                <small class="text-muted">Business Divisions</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="d-flex align-items-center justify-content-center justify-content-sm-start gap-3">
+                            <span class="corp-icon-box" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15 8.5 22 9.3 17 14 18.5 21 12 17.5 5.5 21 7 14 2 9.3 9 8.5 12 2"/></svg>
+                            </span>
+                            <div>
+                                <div class="h4 fw-bold mb-0 tabular-nums" id="stat-bar-brands">--</div>
+                                <small class="text-muted">Trusted Brands</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="d-flex align-items-center justify-content-center justify-content-sm-start gap-3">
+                            <span class="corp-icon-box" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+                            </span>
+                            <div>
+                                <div class="h4 fw-bold mb-0 tabular-nums" id="stat-bar-products">--</div>
+                                <small class="text-muted">Catalog Products</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="d-flex align-items-center justify-content-center justify-content-sm-start gap-3">
+                            <span class="corp-icon-box" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                            </span>
+                            <div>
+                                <div class="h4 fw-bold mb-0 tabular-nums" id="stat-bar-events">--</div>
+                                <small class="text-muted">Upcoming Events</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== ABOUT PAGE ===================== -->
+    <section id="page-about" class="corp-page corp-hidden" data-page="about">
+        <div class="corp-page-header">
+            <div class="container">
+                <span class="corp-eyebrow">Corporate Profile</span>
+                <h1 class="h2 fw-bold mb-2">About Aegis Consolidated Industries</h1>
+                <p class="text-muted mb-0" style="max-width: 44rem;">
+                    A diversified enterprise committed to dependable healthcare formulations, everyday household essentials, modern agronomy, and cold-chain retail distribution.
+                </p>
+            </div>
+        </div>
+
+        <div class="container py-5">
+            <div class="row g-4 mb-5">
+                <div class="col-lg-7">
+                    <div class="corp-card p-4 p-md-5 h-100">
+                        <h2 class="h4 fw-bold mb-3">Mission &amp; Quality Commitment</h2>
+                        <p class="text-muted">
+                            Aegis Consolidated Industries brings together four specialized business divisions under unified standards for safety, traceability, and sustainable growth. From our analytical laboratories in Gazipur to regional agronomy stations and cold-chain hubs, every product is crafted for daily reliability.
+                        </p>
+                        <p class="text-muted mb-4">
+                            We partner closely with pharmacists, institutional buyers, local growers, and neighborhood retailers to ensure essential goods reach families safely and affordably.
+                        </p>
+                        <div class="row g-3">
+                            <div class="col-sm-6">
+                                <div class="p-3 rounded-3 border bg-light h-100">
+                                    <h3 class="h6 fw-bold mb-1">Analytical Quality Control</h3>
+                                    <p class="small text-muted mb-0">Multi-stage laboratory testing and batch traceability across all healthcare and food lines.</p>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="p-3 rounded-3 border bg-light h-100">
+                                    <h3 class="h6 fw-bold mb-1">Sustainable Operations</h3>
+                                    <p class="small text-muted mb-0">Transitioning consumer packaging to recyclable materials and optimizing cold-chain energy use.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    <div class="corp-card p-4 p-md-5 h-100">
+                        <span class="corp-eyebrow">Operational Footprint</span>
+                        <h2 class="h5 fw-bold mb-3">Group Overview</h2>
+                        <dl class="row mb-4 small">
+                            <dt class="col-7 text-muted">Headquarters</dt>
+                            <dd class="col-5 fw-semibold text-end">Dhaka, Bangladesh</dd>
+                            <dt class="col-7 text-muted">Operating Divisions</dt>
+                            <dd class="col-5 fw-semibold text-end tabular-nums" id="about-stat-divisions">--</dd>
+                            <dt class="col-7 text-muted">Managed Brands</dt>
+                            <dd class="col-5 fw-semibold text-end tabular-nums" id="about-stat-brands">--</dd>
+                            <dt class="col-7 text-muted">Active Catalog SKUs</dt>
+                            <dd class="col-5 fw-semibold text-end tabular-nums" id="about-stat-products">--</dd>
+                            <dt class="col-7 text-muted">Manufacturing &amp; Logistics Hubs</dt>
+                            <dd class="col-5 fw-semibold text-end tabular-nums" id="about-stat-departments">--</dd>
+                            <dt class="col-7 text-muted">Upcoming Events</dt>
+                            <dd class="col-5 fw-semibold text-end tabular-nums" id="about-stat-events">--</dd>
+                        </dl>
+                        <a href="#businesses" data-route="businesses" class="btn btn-orange-pill btn-sm w-100 justify-content-center">
+                            <span>Explore Our Divisions</span>
+                            <span class="btn-arrow-circle" aria-hidden="true">&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="corp-card p-4 h-100">
+                        <span class="corp-icon-box mb-3" aria-hidden="true">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                        </span>
+                        <h3 class="h6 fw-bold">Consistent Delivery</h3>
+                        <p class="small text-muted mb-0">Dedicated fleet and regional depots connecting Dhaka, Gazipur, Narayanganj, Bogura, and Chattogram.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="corp-card p-4 h-100">
+                        <span class="corp-icon-box mb-3" aria-hidden="true">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                        </span>
+                        <h3 class="h6 fw-bold">Integrated Brand Portfolio</h3>
+                        <p class="small text-muted mb-0">Six specialized consumer, healthcare, agro, and retail brands backed by sector leadership.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="corp-card p-4 h-100">
+                        <span class="corp-icon-box mb-3" aria-hidden="true">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                        </span>
+                        <h3 class="h6 fw-bold">Community Impact</h3>
+                        <p class="small text-muted mb-0">Empowering over 5,000 partner growers with climate-resilient seeds and real-time crop guidance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== BUSINESSES PAGE ===================== -->
+    <section id="page-businesses" class="corp-page corp-hidden" data-page="businesses">
+        <div class="corp-page-header">
+            <div class="container d-flex flex-wrap justify-content-between align-items-end gap-3">
+                <div>
+                    <span class="corp-eyebrow">Operating Sectors</span>
+                    <h1 class="h2 fw-bold mb-2">Business Divisions</h1>
+                    <p class="text-muted mb-0">Explore each corporate division, its leadership, and its dedicated consumer and industrial brands.</p>
+                </div>
+                <a href="#brands" data-route="brands" class="btn btn-orange-pill btn-sm">
+                    <span>Brands &amp; Products</span>
+                    <span class="btn-arrow-circle" aria-hidden="true">&rarr;</span>
+                </a>
+            </div>
+        </div>
+        <div class="container py-5">
+            <div class="row g-4" id="businesses-list">
+                <div class="col-12 text-muted">Loading divisions&hellip;</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== BRANDS & PRODUCTS PAGE ===================== -->
+    <section id="page-brands" class="corp-page corp-hidden" data-page="brands">
+        <div class="corp-page-header">
+            <div class="container">
+                <span class="corp-eyebrow">Portfolio &amp; Catalog</span>
+                <h1 class="h2 fw-bold mb-2">Brands &amp; Products</h1>
+                <p class="text-muted mb-0">Filter by business sector, brand, or keyword, and select any item to view full specifications.</p>
+            </div>
+        </div>
+
+        <div class="container py-4">
+            <form id="catalog-filter-form" class="corp-card p-3 p-md-4 mb-4">
+                <div class="row g-3 align-items-end">
+                    <div class="col-md-4">
+                        <label for="catalog-search-input" class="form-label small fw-semibold">Search Products or Brands</label>
+                        <input type="search" class="form-control" id="catalog-search-input" placeholder="e.g., Multivitamin, VP-101, Rice...">
+                    </div>
+                    <div class="col-md-3">
+                        <label for="catalog-division-filter" class="form-label small fw-semibold">Sector Category</label>
+                        <select class="form-select" id="catalog-division-filter">
+                            <option value="">All Business Sectors</option>
+                        </select>
+                    </div>
+                    <div class="col-md-3">
+                        <label for="catalog-brand-filter" class="form-label small fw-semibold">Brand</label>
+                        <select class="form-select" id="catalog-brand-filter">
+                            <option value="">All Brands</option>
+                        </select>
+                    </div>
+                    <div class="col-md-2 d-flex gap-2">
+                        <button type="submit" class="btn btn-dark-pill btn-sm px-3 flex-grow-1">Filter</button>
+                        <button type="button" class="btn btn-outline-charcoal btn-sm px-3" id="catalog-reset-btn">Reset</button>
+                    </div>
+                </div>
+            </form>
+
+            <div class="mb-5">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h2 class="h4 fw-bold mb-0">Brands <span class="badge corp-badge-dark ms-1 tabular-nums" id="brands-count-badge">0</span></h2>
+                </div>
+                <div class="row g-3" id="brands-grid">
+                    <div class="col-12 text-muted">Loading brands&hellip;</div>
+                </div>
+            </div>
+
+            <div>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h2 class="h4 fw-bold mb-0">Products Catalog <span class="badge corp-badge-orange ms-1 tabular-nums" id="products-count-badge">0</span></h2>
+                </div>
+                <div class="row g-4" id="products-grid">
+                    <div class="col-12 text-muted">Loading products&hellip;</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== NEWS & EVENTS PAGE ===================== -->
+    <section id="page-news" class="corp-page corp-hidden" data-page="news">
+        <div class="corp-page-header">
+            <div class="container">
+                <span class="corp-eyebrow">Press &amp; Calendar</span>
+                <h1 class="h2 fw-bold mb-2">News &amp; Events</h1>
+                <p class="text-muted mb-0">Stay informed on facility expansions, sustainability programs, and upcoming industry forums.</p>
+            </div>
+        </div>
+
+        <div class="container py-4">
+            <form id="news-filter-form" class="corp-card p-3 p-md-4 mb-4">
+                <div class="row g-3 align-items-end">
+                    <div class="col-md-5">
+                        <label for="news-search-input" class="form-label small fw-semibold">Keyword Search</label>
+                        <input type="search" class="form-control" id="news-search-input" placeholder="Search press releases or topics...">
+                    </div>
+                    <div class="col-md-4">
+                        <label for="news-category-filter" class="form-label small fw-semibold">Category</label>
+                        <select class="form-select" id="news-category-filter">
+                            <option value="">All Categories</option>
+                        </select>
+                    </div>
+                    <div class="col-md-3 d-flex gap-2">
+                        <button type="submit" class="btn btn-dark-pill btn-sm px-3 flex-grow-1">Search</button>
+                        <button type="button" class="btn btn-outline-charcoal btn-sm px-3" id="news-reset-btn">Reset</button>
+                    </div>
+                </div>
+            </form>
+
+            <div class="row g-4 mb-5">
+                <div class="col-lg-8">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <h2 class="h4 fw-bold mb-0">Press Releases <span class="badge corp-badge-dark ms-1 tabular-nums" id="news-count-badge">0</span></h2>
+                    </div>
+                    <div class="row g-3" id="news-grid">
+                        <div class="col-12 text-muted">Loading news&hellip;</div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <h2 class="h4 fw-bold mb-0">Upcoming Events <span class="badge corp-badge-orange ms-1 tabular-nums" id="events-count-badge">0</span></h2>
+                    </div>
+                    <div class="d-flex flex-column gap-3" id="events-list">
+                        <div class="text-muted">Loading events&hellip;</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CAREERS & LEADERSHIP PAGE ===================== -->
+    <section id="page-careers" class="corp-page corp-hidden" data-page="careers">
+        <div class="corp-page-header">
+            <div class="container">
+                <span class="corp-eyebrow">People &amp; Culture</span>
+                <h1 class="h2 fw-bold mb-2">Careers &amp; Leadership</h1>
+                <p class="text-muted mb-0">Meet our sector heads, operational departments, and current career opportunities across Bangladesh.</p>
+            </div>
+        </div>
+
+        <div class="container py-5">
+            <div class="mb-5">
+                <h2 class="h4 fw-bold mb-3">Sector Leadership</h2>
+                <div class="row g-3" id="leadership-grid">
+                    <div class="col-12 text-muted">Loading sector leadership&hellip;</div>
+                </div>
+            </div>
+
+            <div class="mb-5">
+                <h2 class="h4 fw-bold mb-3">Departments &amp; Specialists</h2>
+                <div class="row g-4" id="departments-grid">
+                    <div class="col-12 text-muted">Loading departments&hellip;</div>
+                </div>
+            </div>
+
+            <div>
+                <h2 class="h4 fw-bold mb-3">Open Positions</h2>
+                <div class="row g-4" id="careers-openings-grid">
+                    <div class="col-md-4">
+                        <div class="corp-card corp-card-interactive p-4 h-100 d-flex flex-column">
+                            <span class="badge corp-badge-orange align-self-start mb-2">Quality Assurance &bull; Gazipur</span>
+                            <h3 class="h5 fw-bold">Microbiology &amp; Validation Analyst</h3>
+                            <p class="small text-muted flex-grow-1">Lead analytical method validation, stability testing, and GMP compliance documentation at our Gazipur Manufacturing Complex.</p>
+                            <button type="button" class="btn btn-outline-charcoal btn-sm apply-role-btn" data-role-title="Application: Microbiology & Validation Analyst">Apply Now &rarr;</button>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="corp-card corp-card-interactive p-4 h-100 d-flex flex-column">
+                            <span class="badge corp-badge-orange align-self-start mb-2">Supply Chain &bull; Narayanganj</span>
+                            <h3 class="h5 fw-bold">Cold-Chain Operations Coordinator</h3>
+                            <p class="small text-muted flex-grow-1">Manage temperature-monitored fleet dispatch, regional depot inventory balancing, and MetroMart Express hub fulfillment.</p>
+                            <button type="button" class="btn btn-outline-charcoal btn-sm apply-role-btn" data-role-title="Application: Cold-Chain Operations Coordinator">Apply Now &rarr;</button>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="corp-card corp-card-interactive p-4 h-100 d-flex flex-column">
+                            <span class="badge corp-badge-orange align-self-start mb-2">Agribusiness &bull; Bogura</span>
+                            <h3 class="h5 fw-bold">Regional Field Agronomist</h3>
+                            <p class="small text-muted flex-grow-1">Coordinate hybrid seed field trials, grower training workshops, and soil health advisory outreach with AgroYield Seeds.</p>
+                            <button type="button" class="btn btn-outline-charcoal btn-sm apply-role-btn" data-role-title="Application: Regional Field Agronomist">Apply Now &rarr;</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CONTACT PAGE ===================== -->
+    <section id="page-contact" class="corp-page corp-hidden" data-page="contact">
+        <div class="corp-page-header">
+            <div class="container">
+                <span class="corp-eyebrow">Connect With Us</span>
+                <h1 class="h2 fw-bold mb-2">Contact &amp; Business Inquiries</h1>
+                <p class="text-muted mb-0">Reach our commercial, institutional, or media teams using the inquiry form below.</p>
+            </div>
+        </div>
+
+        <div class="container py-5">
+            <div class="row g-4">
+                <div class="col-lg-7">
+                    <div class="corp-card p-4 p-md-5">
+                        <h2 class="h4 fw-bold mb-3">Send an Inquiry</h2>
+
+                        <div id="contact-feedback" class="alert d-none" role="alert"></div>
+
+                        <form id="contact-form" novalidate>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="contact-name" class="form-label fw-semibold small">Full Name *</label>
+                                    <input type="text" class="form-control" id="contact-name" name="senderName" required minlength="2" maxlength="120" placeholder="Your full name">
+                                    <div class="invalid-feedback" id="err-senderName">Please enter your full name (2-120 characters).</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="contact-email" class="form-label fw-semibold small">Email Address *</label>
+                                    <input type="email" class="form-control" id="contact-email" name="senderEmail" required placeholder="name@company.com">
+                                    <div class="invalid-feedback" id="err-senderEmail">Please enter a valid email address.</div>
+                                </div>
+                                <div class="col-12">
+                                    <label for="contact-org" class="form-label fw-semibold small">Organization (Optional)</label>
+                                    <input type="text" class="form-control" id="contact-org" name="organization" placeholder="Company, pharmacy, or institution name">
+                                    <div class="invalid-feedback" id="err-organization"></div>
+                                </div>
+                                <div class="col-12">
+                                    <label for="contact-subject" class="form-label fw-semibold small">Subject *</label>
+                                    <input type="text" class="form-control" id="contact-subject" name="subject" required minlength="3" maxlength="160" placeholder="Wholesale order, partnership, or career inquiry">
+                                    <div class="invalid-feedback" id="err-subject">Subject must be between 3 and 160 characters.</div>
+                                </div>
+                                <div class="col-12">
+                                    <label for="contact-message" class="form-label fw-semibold small">Message *</label>
+                                    <textarea class="form-control" id="contact-message" name="message" rows="5" required minlength="5" maxlength="1500" placeholder="Share details about your request..."></textarea>
+                                    <div class="invalid-feedback" id="err-message">Message must be between 5 and 1500 characters.</div>
+                                </div>
+                                <div class="col-12 d-flex flex-wrap gap-2 pt-2">
+                                    <button type="submit" class="btn btn-orange-pill" id="contact-submit-btn">
+                                        <span>Submit Inquiry</span>
+                                        <span class="btn-arrow-circle" aria-hidden="true">&rarr;</span>
+                                    </button>
+                                    <button type="reset" class="btn btn-outline-charcoal" id="contact-reset-btn">Clear Form</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    <div class="corp-card p-4 p-md-5 mb-4">
+                        <span class="corp-eyebrow">Headquarters</span>
+                        <h3 class="h5 fw-bold mb-3">Aegis House, Dhaka</h3>
+                        <ul class="list-unstyled small text-muted mb-0 d-flex flex-column gap-3">
+                            <li>
+                                <strong class="text-dark d-block">Corporate Office</strong>
+                                Level 6, Gulshan Avenue, Dhaka 1212, Bangladesh
+                            </li>
+                            <li>
+                                <strong class="text-dark d-block">Manufacturing &amp; QA Complex</strong>
+                                Gazipur Industrial Zone &amp; Narayanganj Logistics Hub
+                            </li>
+                            <li>
+                                <strong class="text-dark d-block">General &amp; Media Inquiries</strong>
+                                contact@aegisgroup.com
+                            </li>
+                            <li>
+                                <strong class="text-dark d-block">Business Hours</strong>
+                                Sunday &ndash; Thursday, 9:00 AM &ndash; 6:00 PM BST
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="corp-card p-4" style="background-color: var(--corp-orange-soft); border-color: rgba(249, 87, 26, 0.22);">
+                        <h3 class="h6 fw-bold mb-2">Institutional Distribution</h3>
+                        <p class="small text-muted mb-3">
+                            Need bulk product specifications, GMP certifications, or cold-chain fulfillment schedules? Our team typically responds within one business day.
+                        </p>
+                        <a href="#brands" data-route="brands" class="fw-semibold small text-accent-orange text-decoration-none">Browse Full Product Catalog &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- Shared Detail Modal -->
+<div class="modal fade" id="detailModal" tabindex="-1" aria-labelledby="detailModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable">
+        <div class="modal-content border-0 shadow-lg" style="border-radius: 16px; overflow: hidden;">
+            <div class="modal-header border-0" style="background-color: var(--corp-ink); color: #ffffff;">
+                <div>
+                    <span class="badge corp-badge-orange mb-1" id="detailModalBadge">Detail</span>
+                    <h2 class="modal-title h5 fw-bold text-white" id="detailModalLabel">Item Detail</h2>
+                </div>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" id="detailModalCloseBtn" aria-label="Close"></button>
+            </div>
+            <div class="modal-body p-4" id="detailModalBody"></div>
+            <div class="modal-footer border-top">
+                <button type="button" class="btn btn-outline-charcoal btn-sm" data-bs-dismiss="modal" id="detailModalDismissBtn">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Clean Footer -->
+<footer class="corp-footer mt-auto py-5">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-5">
+                <div class="d-flex align-items-center gap-2 mb-3">
+                    <span class="corp-brand-mark" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round">
+                            <path d="M12 2L20 7V17L12 22L4 17V7L12 2Z"/>
+                            <circle cx="12" cy="12" r="3" fill="currentColor" stroke="none"/>
+                        </svg>
+                    </span>
+                    <span class="fw-bold text-white fs-5">Aegis Consolidated Industries</span>
+                </div>
+                <p class="small mb-2" style="max-width: 24rem;">
+                    Delivering trusted healthcare formulations, consumer care essentials, climate-resilient seeds, and cold-chain retail distribution across Bangladesh.
+                </p>
+            </div>
+            <div class="col-6 col-lg-3">
+                <h3 class="h6 text-white fw-bold mb-3">Company</h3>
+                <ul class="list-unstyled small d-flex flex-column gap-2 mb-0">
+                    <li><a href="#home" data-route="home">Home</a></li>
+                    <li><a href="#businesses" data-route="businesses">Businesses</a></li>
+                    <li><a href="#brands" data-route="brands">Brands &amp; Products</a></li>
+                    <li><a href="#about" data-route="about">About Us</a></li>
+                    <li><a href="#news" data-route="news">News &amp; Events</a></li>
+                    <li><a href="#careers" data-route="careers">Careers &amp; Leadership</a></li>
+                </ul>
+            </div>
+            <div class="col-6 col-lg-4">
+                <h3 class="h6 text-white fw-bold mb-3">Corporate Office</h3>
+                <ul class="list-unstyled small d-flex flex-column gap-2 mb-0">
+                    <li>Aegis House, Gulshan Avenue, Dhaka 1212</li>
+                    <li>contact@aegisgroup.com</li>
+                    <li><a href="#contact" data-route="contact">Submit an Inquiry &rarr;</a></li>
+                    <li><a href="/admin">Employee &amp; Editor Portal &rarr;</a></li>
+                </ul>
+            </div>
+        </div>
+        <hr class="border-light border-opacity-15 my-4">
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 small text-white-50">
+            <span>&copy; 2026 Aegis Consolidated Industries. All rights reserved.</span>
+            <span>Dhaka &bull; Gazipur &bull; Narayanganj &bull; Bogura</span>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="/js/portal.js"></script>
+</body>
+</html>
