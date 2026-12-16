@@ -1,0 +1,9 @@
+- Project: Academic OOP lab, independent corporate website inspired by ACI PLC Bangladesh (NOT official, placeholder content only).
+- Stack: Java 17, Spring Boot, Maven, Spring Data JPA, static frontend (HTML/CSS/JS/Bootstrap 5) served from src/main/resources/static, H2 by default, "mysql" profile ready (application.properties.example, no hardcoded passwords).
+- Base package: com.corporate (config, controller, model, repository, service, network, exception, demo).
+- OOP must be REAL and visible: abstract class User -> Admin/Editor/Customer (super() chaining), interface Publishable implemented by News and Event (runtime polymorphism), encapsulation with validated setters in Product, composition (Brand has Products, BusinessDivision has Brands, Department has Employees), overloading (searchNews(keyword) / searchNews(keyword, category)), overriding, static, final, this, exception handling, a thread example.
+- Every class has a 1-line Javadoc: "Demonstrates: <concepts>". Add short inline comments at super(), @Override, interface calls, composition fields.
+- Auth: simple session or token login with ADMIN/EDITOR roles, enforced in backend (no frontend-only checks). Skip Spring Security if it slows us down.
+- Socket: real TCP ServerSocket on port 9090, ClientHandler threads, thread-safe client list, separate NotificationClient main class. Publishing News broadcasts "NEW_NEWS_PUBLISHED: <title>".
+- Never fake features. Never claim a test passed unless executed.
+- Priority slice: Public site -> Admin login -> Publish News -> DB save -> TCP notification received by client.

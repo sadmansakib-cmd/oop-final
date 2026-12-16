@@ -1,0 +1,29 @@
+{
+  "name": "aegis",
+  "main": "cloudflare/worker.js",
+  "compatibility_date": "2026-12-06",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": "./src/main/resources/static",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*", "/admin", "/admin/", "/favicon.ico"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "oop-lab-db",
+      "database_id": "5e3ab37a-9cf2-467b-be31-f0f8e9487ea1"
+    }
+  ],
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 0.01
+    }
+  }
+}
